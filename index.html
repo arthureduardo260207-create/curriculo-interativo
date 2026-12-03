@@ -1,82 +1,200 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Arthur Eduardo | Minha Página</title>
-    </head>
-    <body>
 
-        <header>
-         <h1>Arthur Eduardo</h1>
-            <p>Estudante de Análise e Desenvolvimento de Sistemas</p>
-        </header>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        <main>
+    <!-- DICA: Título que aparece na aba do navegador -->
+    <title>Arthur Eduardo | Currículo</title>
 
+    <!-- DICA: Conecta este HTML com o arquivo de estilos (CSS) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= INÍCIO DO CABEÇALHO ================= -->
+    <header>
+
+        <!-- DICA: Troque seu nome ou título profissional abaixo -->
+        <h1>Arthur Eduardo</h1>
+
+        <p>Estudante de Análise e Desenvolvimento de Sistemas</p>
+
+        <!-- DICA: Atualize aqui sua localização, e-mail ou telefone -->
+        <p>Ribeirão das Neves, MG • arthureduardo260207@gmail.com</p>
+
+        <!-- DICA: Botão que alterna entre tema claro e escuro via JavaScript -->
+        <button type="button" id="btn-tema">
+            🌙 Modo Escuro
+        </button>
+
+    </header>
+    <!-- ================= FIM DO CABEÇALHO ==================== -->
+
+
+    <!-- ================= CONTEÚDO PRINCIPAL ================== -->
+    <main>
+
+        <!-- SEÇÃO 1: RESUMO PROFISSIONAL -->
         <section id="sobre">
-            <h2>Sobre mim</h2>
+            <h2>Sobre Mim</h2>
+
             <p>
-                Tenho 19 anos, moro em Ribeirão das Neves e estou aprendendo HTML para criar meus primeiros sites.
+                Estudante de Análise e Desenvolvimento de Sistemas,
+                focado em desenvolvimento web e banco de dados.
+                Busco oportunidade de estágio para aplicar meus
+                conhecimentos técnicos e evoluir na área de tecnologia.
             </p>
         </section>
 
-        <section id="gostos">
-            <h2>Meus interesses</h2>
-            <p>
-                Gosto de tecnologia, futebol, música e desenvolvimento web.
-            </p>
+
+        <!-- SEÇÃO 2: FORMAÇÃO ACADÊMICA -->
+        <section id="formacao">
+            <h2>Formação Acadêmica</h2>
+
+            <div class="item">
+                <h3>Tecnólogo em Análise e Desenvolvimento de Sistemas</h3>
+
+                <p>
+                    Centro Universitário Newton Paiva • Cursando
+                </p>
+            </div>
         </section>
 
-        <section>
-            <h2>Onde estudo</h2>
-            <p>
-                <a href="https://newtonpaiva.br" target="_blank">
-                    Centro Universitário Newton Paiva
-                </a>
-            </p>
+
+        <!-- SEÇÃO 3: HABILIDADES TÉCNICAS -->
+        <section id="habilidades">
+            <h2>Habilidades</h2>
+
+            <!-- DICA: Os botões permitem filtrar as habilidades por categoria -->
+            <div class="filtros">
+
+                <button type="button"
+                    class="filtro-btn ativo"
+                    data-categoria="todas">
+                    Todas
+                </button>
+
+                <button type="button"
+                    class="filtro-btn"
+                    data-categoria="front">
+                    Front-end
+                </button>
+
+                <button type="button"
+                    class="filtro-btn"
+                    data-categoria="back">
+                    Dados & Ferramentas
+                </button>
+
+            </div>
+
+            <!-- DICA: Cada habilidade possui uma categoria definida pelo data-categoria -->
+            <ul class="lista-skills">
+
+                <li class="skill" data-categoria="front">HTML5</li>
+
+                <li class="skill" data-categoria="front">CSS3</li>
+
+                <li class="skill" data-categoria="front">JavaScript</li>
+
+                <li class="skill" data-categoria="back">MySQL / Banco de Dados</li>
+
+            </ul>
         </section>
 
-        <section>
-            <h2>Minha foto</h2>
-            <img src="images.jpg"
-           alt="Foto representando Arthur Eduardo"
-           width="300">
+
+        <!-- SEÇÃO 4: PROJETOS -->
+        <section id="projetos">
+            <h2>Projetos</h2>
+
+            <div class="item">
+                <h3>Currículo Interativo Web</h3>
+
+                <p>
+                    Página desenvolvida em HTML, CSS e JavaScript,
+                    com o objetivo de apresentar meu currículo de
+                    forma interativa e responsiva.
+                </p>
+            </div>
+
+            <div class="item">
+                <h3>Projeto Peppa Pig Games</h3>
+
+                <p>
+                    Plataforma interativa para a comunidade gamer,
+                    permitindo trocar dicas, avaliar jogos com notas
+                    e publicar opiniões. Projeto acadêmico desenvolvido
+                    no 2º semestre com HTML5, CSS3, JavaScript e PHP.
+                </p>
+            </div>
+
+            <div class="item">
+                <h3>Cadastro de Usuários</h3>
+
+                <p>
+                    Sistema de cadastro de clientes desenvolvido em
+                    Python, com funcionalidades de cadastro, listagem,
+                    exclusão e validação de dados. Ainda está em
+                    desenvolvimento, com planos de incluir um banco de dados.
+                </p>
+            </div>
         </section>
 
-        </main>
 
-        <footer>
-            <p>Arthur Eduardo © 2026</p>
-        </footer>
-        <ul>
-            <li><a href="#sobre">Sobre mim</a></li>
-            <li><a href="#gostos">O que eu gosto</a></li>
-            <li><a href="#contato">Contato</a></li>
-        </ul>
-        <h3>Minhas três séries favoritas</h3>
-        <ol>
-            <li>A primeira é Peaky Blinders </li>
-            <li>A segunda é Suits - Homens de Terno</li>
-            <li>A terceira é You- Voce</li>
-        </ol>
+        <!-- SEÇÃO 5: CONTATO -->
         <section id="contato">
-            <h2>Fale comigo</h2>
-            <form action="#" method="post">
-                <fieldset>
-                        <legend>Seus dados</legend>
-                    <div>
-                        <label for="nome">Nome</label>
-                        <input type="text" id="nome" name="nome" required>
-                    </div>
-                    <div>
-                         <label for="assunto">Assunto</label>
-                        <select id="assunto" name="assunto"> ... </select>
-                    </div>
-                </fieldset>
-                        <button type="submit">Enviar</button>
-            </form>
+            <h2>Contato</h2>
+
+            <div class="contato-conteudo">
+
+                <p>
+                    Estou aberto a oportunidades de estágio,
+                    projetos e novas conexões na área de tecnologia.
+                </p>
+
+                <!-- DICA: Botões para entrar em contato pelo WhatsApp ou e-mail -->
+                <div class="botoes-contato">
+
+                    <!-- DICA: Abre uma conversa diretamente no WhatsApp -->
+                    <a href="https://wa.me/5531996546874"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="btn-whatsapp">
+                        WhatsApp
+                    </a>
+
+                    <!-- DICA: Abre o aplicativo de e-mail para enviar uma mensagem -->
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=arthureduardo260207@gmail.com"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="btn-email">
+                        Enviar e-mail
+                    </a>
+
+                </div>
+
+            </div>
         </section>
-    </body>
-    
+
+    </main>
+    <!-- ================= FIM DO CONTEÚDO ===================== -->
+
+
+    <!-- ================= RODAPÉ ============================== -->
+    <footer>
+
+        <!-- DICA: Lembre-se de atualizar o ano aqui quando necessário -->
+        <p>Arthur Eduardo © 2026</p>
+
+    </footer>
+
+
+    <!-- DICA: Conecta o JavaScript (sempre deixar por último antes de fechar o body) -->
+    <script src="script.js"></script>
+
+</body>
 </html>

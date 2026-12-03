@@ -1,0 +1,223 @@
+
+/* ================= CORES DO SITE ================= */
+
+/* DICA: Variáveis que definem as cores do tema claro */
+:root {
+    --cor-fundo-pagina: #e9ecef;
+    --cor-cartao: #ffffff;
+    --cor-texto: #333333;
+    --cor-destaque: #0056b3;
+    --cor-borda: #dddddd;
+}
+
+/* DICA: Quando o JavaScript ativa o dark-mode, estas cores são utilizadas */
+body.dark-mode {
+    --cor-fundo-pagina: #121212;
+    --cor-cartao: #1e1e1e;
+    --cor-texto: #e0e0e0;
+    --cor-destaque: #4da3ff;
+    --cor-borda: #333333;
+}
+
+
+/* ================= CONFIGURAÇÕES GERAIS ================= */
+
+/* DICA: Define a cor do fundo externo da página */
+html {
+    background-color: var(--cor-fundo-pagina);
+    transition: background-color 0.3s;
+}
+
+/* DICA: Configura o cartão principal onde fica o currículo */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: var(--cor-cartao);
+    color: var(--cor-texto);
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    line-height: 1.6;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+
+/* ================= CABEÇALHO ================= */
+
+header {
+    border-bottom: 2px solid var(--cor-borda);
+    padding-bottom: 20px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    margin: 0;
+    color: var(--cor-destaque);
+    font-size: 2.2rem;
+}
+
+
+/* ================= TÍTULOS DAS SEÇÕES ================= */
+
+h2 {
+    color: var(--cor-destaque);
+    border-bottom: 1px solid var(--cor-borda);
+    padding-bottom: 5px;
+    margin-top: 30px;
+}
+
+
+/* ================= PROJETOS E FORMAÇÃO ================= */
+
+/* DICA: Cria uma linha lateral para destacar cada item */
+.item {
+    margin-bottom: 20px;
+    padding-left: 15px;
+    border-left: 3px solid var(--cor-destaque);
+}
+
+.item h3 {
+    margin: 0 0 5px 0;
+}
+
+
+/* ================= BOTÃO DE MODO ESCURO ================= */
+
+button {
+    background-color: var(--cor-destaque);
+    color: #ffffff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+
+/* ================= FILTROS DE HABILIDADES ================= */
+
+.filtros {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+/* DICA: Botões que não estão selecionados */
+.filtro-btn {
+    background-color: #6c757d;
+}
+
+/* DICA: Destaca o filtro selecionado */
+.filtro-btn.ativo {
+    background-color: var(--cor-destaque);
+}
+
+
+/* ================= LISTA DE HABILIDADES ================= */
+
+.lista-skills {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* DICA: Aparência de cada habilidade */
+.skill {
+    background-color: var(--cor-destaque);
+    color: #ffffff;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+}
+
+/* DICA: Classe utilizada pelo JavaScript para esconder habilidades */
+.escondido {
+    display: none;
+}
+
+
+/* ================= SEÇÃO DE CONTATO ================= */
+
+.contato-conteudo {
+    text-align: center;
+    padding: 20px 10px;
+}
+
+.contato-conteudo p {
+    margin-bottom: 20px;
+}
+
+/* DICA: Organiza os botões de contato */
+.botoes-contato {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* DICA: Estilo compartilhado pelos botões de contato */
+.btn-whatsapp,
+.btn-email {
+    display: inline-block;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* DICA: Cor do botão do WhatsApp */
+.btn-whatsapp {
+    background-color: #162992;
+}
+
+/* DICA: Cor do botão de e-mail */
+.btn-email {
+    background-color: #6c3483;
+}
+
+/* DICA: Efeito visual ao passar o mouse */
+.btn-whatsapp:hover,
+.btn-email:hover {
+    opacity: 0.85;
+    transform: translateY(-2px);
+}
+
+
+/* ================= RODAPÉ ================= */
+
+footer {
+    margin-top: 40px;
+    padding-top: 15px;
+    border-top: 1px solid var(--cor-borda);
+    text-align: center;
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+
+/* ================= RESPONSIVIDADE ================= */
+
+/* DICA: Ajusta o currículo para telas menores, como celulares */
+@media (max-width: 600px) {
+
+    body {
+        margin: 10px;
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+
+}
