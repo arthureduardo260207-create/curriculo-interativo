@@ -1,47 +1,62 @@
- Minha Página Pessoal
+Currículo Interativo — Arthur Eduardo
 
-Este projeto consiste em uma página pessoal desenvolvida utilizando **HTML5**. A página apresenta algumas informações sobre mim, meus interesses, onde estudo, minhas séries favoritas e uma área para contato.
+Este projeto consiste em um currículo profissional interativo, desenvolvido utilizando HTML5, CSS3 e JavaScript. A página apresenta minha trajetória acadêmica, habilidades técnicas, projetos desenvolvidos e informações para contato.
 
- Sobre o projeto
+Sobre o projeto
 
-A página foi criada como parte dos meus estudos de **Desenvolvimento Web**, com o objetivo de praticar os principais conceitos de HTML, como estrutura de páginas, títulos, parágrafos, links, imagens, listas, formulários e organização de conteúdo com `header`, `main`, `section` e `footer`.
+O currículo foi desenvolvido como parte dos meus estudos em Análise e Desenvolvimento de Sistemas, com o objetivo de aplicar na prática os conhecimentos adquiridos em Desenvolvimento Web e criar uma apresentação profissional para o mercado de tecnologia.
 
- Funcionalidades
+A proposta é apresentar minhas informações de maneira organizada, moderna e responsiva, facilitando o acesso ao meu perfil profissional.
 
-* Apresentação pessoal
-* Seção "Sobre mim"
-* Lista de interesses
-* Link para a instituição onde estudo
-* Exibição de uma imagem
-* Menu de navegação interno
-* Lista das três séries favoritas
-* Formulário de contato
-* Rodapé com identificação e ano
+Funcionalidades
 
- Tecnologias utilizadas
+Apresentação pessoal e resumo profissional.
 
-* HTML5
+Seção de formação acadêmica.
 
- Estrutura do projeto
+Exibição de habilidades técnicas.
 
-```text
-meu-site/
+Filtros interativos para separar as habilidades por categoria.
+
+Alternância entre modo claro e modo escuro.
+
+Apresentação de projetos desenvolvidos.
+
+Botão de contato pelo WhatsApp.
+
+Botão para envio de e-mail.
+
+Layout responsivo para diferentes tamanhos de tela.
+
+Tecnologias utilizadas
+
+HTML5: estruturação e organização do conteúdo.
+
+CSS3: estilização, cores, layout e responsividade.
+
+JavaScript: interatividade, filtros de habilidades e alternância de temas.
+
+Estrutura do projeto
+
+curriculo/
 │
 ├── index.html
-└── images.jpg
-```
+├── style.css
+├── script.js
+└── README.md
 
- Como executar
+Como executar
 
-1. Baixe ou clone este repositório.
-2. Abra a pasta do projeto no **Visual Studio Code**.
-3. Abra o arquivo `index.html`.
-4. Execute o arquivo no navegador ou utilize a extensão **Live Server**.
+Baixe ou clone este repositório.
 
- Objetivo
+Abra a pasta do projeto no Visual Studio Code.
 
-Este projeto tem como objetivo colocar em prática os conhecimentos iniciais de **HTML5** e servir como um dos meus primeiros projetos de desenvolvimento web.
+Abra o arquivo index.html.
 
----
+Execute no navegador ou utilize a extensão Live Server.
 
-**Arthur Eduardo © 2026**
+Objetivo profissional
+
+Este projeto também funciona como parte do meu portfólio acadêmico e profissional. Meu objetivo é continuar desenvolvendo minhas habilidades em programação, adquirir experiência prática e conquistar uma oportunidade de estágio na área de tecnologia.
+
+Arthur Eduardo © 2026
